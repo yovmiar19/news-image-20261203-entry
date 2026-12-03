@@ -316,8 +316,6 @@ def icon_chart(c, x, y, w, h, accent):
                accent, 5)
     ex, ey = pts[-1]
     c.poly([(ex - 2, ey - 14), (ex + 12, ey - 2), (ex - 14, ey + 2)], RED)
-    draw_text(c, x + w - 44, y + 8, "161", 3, RED, align="center")
-    draw_text(c, x0 + 10, y + 6, "160.6", 2, GREY, align="left")
 
 
 def icon_car(c, x, y, w, h, accent):
@@ -372,22 +370,22 @@ ICONS = {
 STORIES = [
     dict(kicker="CHINA - DIPLOMACY", accent=(160, 30, 30), icon="train",
          headline=["KIM ENDS CHINA", "STATE VISIT"],
-         label="KCNA: FIRST STATE VISIT IN 44 YEARS OVER AS KIM HEADS HOME BY TRAIN"),
+         label="BEIJING CONFIRMS: FIRST STATE VISIT IN 44 YEARS OVER AS KIM HEADS HOME BY TRAIN"),
     dict(kicker="SAUDI ARABIA - CONFLICT", accent=(180, 83, 9), icon="missile",
          headline=["MISSILE DEBRIS", "HITS RIYADH TOWER"],
          label="FOUR HURT AS DEBRIS FROM AN INTERCEPTED HOUTHI MISSILE FALLS ON AN OFFICE BLOCK"),
     dict(kicker="USA - TECH", accent=(46, 125, 50), icon="chip",
-         headline=["HUANG FACES", "THE SENATE"],
-         label="NVIDIA CHIEF IS SOLE WITNESS TODAY ON AI CHIPS REACHING CHINA"),
+         headline=["NVIDIA'S HUANG", "GRILLED IN SENATE"],
+         label="CONCEDES COMPUTERS WITH NVIDIA CHIPS ARE BEING SMUGGLED"),
     dict(kicker="JAPAN - MARKETS", accent=(31, 58, 147), icon="chart",
-         headline=["YEN AT 160.6 AS", "TOKYO CALLS US"],
-         label="JAPAN FINANCE CHIEF MEETS US TREASURY TODAY OVER THE WEAK YEN"),
-    dict(kicker="USA - BUSINESS", accent=(51, 65, 85), icon="car",
-         headline=["TESLA VOTES", "TODAY IN AUSTIN"],
-         label="SHAREHOLDERS DECIDE ON MUSK BOARD SEAT; SPACEX DEAL NOT ON BALLOT"),
+         headline=["JAPAN, US TALK AS", "YEN SLIDES"],
+         label="KATAYAMA, BESSENT AGREE TO COORDINATE CLOSELY ON FX"),
+    dict(kicker="UKRAINE - WAR", accent=(160, 30, 30), icon="missile",
+         headline=["RUSSIAN STRIKE HITS", "KYIV MALL"],
+         label="AT LEAST 4 KILLED; GERMANY SUMMONS RUSSIAN ENVOY OVER EMBASSY DAMAGE"),
     dict(kicker="SWITZERLAND - SPORT", accent=(15, 118, 110), icon="chess",
-         headline=["GUKESH MUST WIN", "GAME 8 TODAY"],
-         label="WORLD CHAMPION HAS WHITE TODAY, TRAILS SINDAROV 4.5-2.5 AFTER GAME 7 DRAW"),
+         headline=["GUKESH HELD TO DRAW", "IN GAME 8"],
+         label="SINDAROV LEADS 5-3 WITH SIX GAMES LEFT IN GENEVA"),
 ]
 
 
@@ -448,7 +446,7 @@ def draw_image():
               "ALL ITEMS HAPPENED OR WERE FIRST REPORTED THU 3 DEC 2026 (ANY TIME ZONE)",
               2, GREY, align="center")
     draw_text(c, W // 2, 1004,
-              "SOURCES: REUTERS - AP - KCNA - CHESS.COM - TESLA SEC FILING",
+              "SOURCES: REUTERS - AP - CHESS.COM - SENATE HEARING - CHINA FOREIGN MINISTRY",
               2, GREY, align="center")
     return c
 
